@@ -1529,7 +1529,12 @@ update_term_size(void)
 
 	if(is_term_resized(ws.ws_row, ws.ws_col))
 	{
-		resizeterm(ws.ws_row, ws.ws_col);
+		/* Not resizeterm(), which also pushes KEY_RESIZE into the input queue.
+		 * The caller lays the windows out and redraws them anyway, and handling of
+		 * that key would do it all again right after. */
+		resize_term(ws.ws_row, ws.ws_col);
+		/* Contents of the terminal are unknown after a resize. */
+		clearok(curscr, TRUE);
 	}
 #elif defined(__PDCURSES__)
 	if(is_termresized())

@@ -1,0 +1,28 @@
+step                     base-qv-kitty           pt-qv-kitty        kitty-qv-kitty
+                        images/deletes        images/deletes        images/deletes
+start                              0/0                   0/0                   0/0
+view-on                            2/0                   1/0                   2/0
+j b.png                            2/0                   1/0                   2/1
+j big.png                          2/0                   1/0                   2/1
+cmdline : Esc                      0/0                   0/0                   0/0
+Ctrl-L                             3/0                   1/0                   3/1
+t (select)                         1/0                   0/0                   1/0
+menu :version                      0/0                   0/0                   0/1
+menu closed                        3/0                   1/0                   3/0
+sort dialog                        0/0                   0/0                   0/1
+sort closed                        3/0                   1/0                   3/1
+resize 150                         2/0                   1/0                   2/1
+resize 160                         4/0                   1/0                   4/2
+shell :!true                       2/0                   1/0                   2/1
+long message                       0/0                   0/0                   0/0
+message closed                     3/0                   1/0                   3/1
+suggest z                          0/0                   0/0                   0/1
+suggest closed                     2/0                   1/0                   2/0
+tabnew                             2/0                   1/0                   2/1
+tab back                           2/0                   1/0                   2/1
+tabclose                           2/0                   1/0                   2/1
+k b.png                            2/0                   1/0                   2/1
+k a.jpg                            2/0                   1/0                   2/1
+quit                               0/0                   0/0                   0/1
+end                                0/0                   0/0                   0/0
+total                             39/0                  16/0                 39/18

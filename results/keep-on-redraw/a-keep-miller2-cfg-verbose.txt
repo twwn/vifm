@@ -1,0 +1,13 @@
+== r2-keep-miller2-cfg
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+miller both             2     37336      0 54,1 intact | 134,1 intact  [send@54,1 send@134,1]
+j b.png                 1     79149      1 134,1 intact | 54,1 intact  [wipe@54,1 send@54,1]
+Tab                     0         0      0 134,1 intact | 54,1 intact  []
+j other b.png           1     79149      1 54,1 intact | 134,1 intact  [wipe@134,1 send@134,1]
+Tab back                0         0      0 54,1 intact | 134,1 intact  []
+Tab again               0         0      0 54,1 intact | 134,1 intact  []
+Ctrl-L                  2    158298      2 134,1 intact | 54,1 intact  [wipe@134,1 send@134,1 wipe@54,1 send@54,1]
+k                       1     18668      1 134,1 DAMAGED | 54,1 intact | 134,1 intact  [wipe@134,1 send@134,1]
+quit                    0         0      2 134,1 DAMAGED | 54,1 DAMAGED | 134,1 DAMAGED  [wipe@54,1 wipe@134,1]
+total                   7    372600      7

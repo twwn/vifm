@@ -1,0 +1,19 @@
+== c3-dialogs-dialogs-cfg step                             update_start            ui_pass_through                  wipe_area populate_dir_list_internal
+step               sixels     bytes  wipes image at end start                                       3                          0                          0                          4
+start                   0         0      0 none view-on                                     3                          4                          2                          0
+view-on                 2    326604      0 76x22 at 82,2, intact  sent at +103,107 ms j b.png                                     2                          3                          2                          0
+j b.png                 2   1204118      1 76x26 at 82,2, intact  sent at +114,117 ms sort dialog                                 0                          0                          1                          0
+sort dialog             0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten sort Esc                                    2                          2                          1                          0
+sort Esc                2   1204118      0 76x26 at 82,2, intact  sent at +6,8 ms sort dialog 2                               0                          0                          1                          0
+sort dialog 2           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten sort Enter                                  2                          3                          1                          1
+sort Enter              3   1806177      1 76x26 at 82,2, intact  sent at +3,9,16 ms change dialog                               0                          0                          1                          0
+change dialog           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten change Esc                                  2                          2                          1                          0
+change Esc              2   1204118      0 76x26 at 82,2, intact  sent at +6,8 ms t select                                    1                          1                          0                          0
+t select                1    602059      0 76x26 at 82,2, intact  sent at +1 ms sort dialog sel                             0                          0                          1                          0
+sort dialog sel         0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten sort Esc sel                                2                          2                          1                          0
+sort Esc sel            2   1204118      0 76x26 at 82,2, intact  sent at +7,12 ms t select 2                                  1                          1                          0                          0
+t select 2              1    602059      0 76x26 at 82,2, intact  sent at +1 ms change dialog sel                           0                          0                          1                          0
+change dialog sel       0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten change Esc sel                              2                          2                          1                          0
+change Esc sel          2   1204118      0 76x26 at 82,2, intact  sent at +7,15 ms quit                                        0                          0                          1                          0
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten total                                      20                         20                         15                          5
+total                  17   9357489      8 

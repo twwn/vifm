@@ -1,0 +1,6 @@
+1500     summary: before=100.9 after=94.5 blank_runs=1 blank_frames=7 failed=1 frames=69 span=1100ms
+1600     summary: before=94.5 after=100.9 blank_runs=1 blank_frames=1 failed=1 frames=69 span=1091ms
+1500     summary: before=100.9 after=94.5 blank_runs=1 blank_frames=1 failed=1 frames=69 span=1096ms
+1600     summary: before=94.5 after=100.9 blank_runs=0 blank_frames=0 failed=1 frames=69 span=1107ms
+1500     summary: before=100.9 after=94.5 blank_runs=1 blank_frames=1 failed=1 frames=69 span=1106ms
+1600     summary: before=94.5 after=100.9 blank_runs=1 blank_frames=1 failed=1 frames=69 span=1104ms

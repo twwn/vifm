@@ -1,0 +1,18 @@
+== rz-base-viewmode
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+j b.png                 0         0      0 none
+e (view mode)           1    602059      0 76x26 at 2,2, intact
+j                       1    602059      1 76x26 at 2,2, intact
+k                       1    602059      1 76x26 at 2,2, intact
+Ctrl-D                  1    602059      1 76x26 at 2,2, intact
+G                       1    602059      1 76x26 at 2,2, intact
+gg                      1    602059      1 76x26 at 2,2, intact
+/x search               1    602059      1 76x26 at 2,2, intact
+r (redraw)              1    602059      1 76x26 at 2,2, intact
+Ctrl-L                  1    602059      1 76x26 at 2,2, intact
+resize 150              4   2127868      3 71x24 at 2,2, intact
+resize 160              4   2408236      3 76x26 at 2,2, intact
+q                       0         0      1 76x26 at 2,2, 1976 of 1976 cells overwritten
+quit                    0         0      0 76x26 at 2,2, 1976 of 1976 cells overwritten
+total                  17   9954635     15

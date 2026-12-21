@@ -1,0 +1,12 @@
+Tab-L    summary: before=67.1 after=67.1 blank_runs=0 blank_frames=5 frames=70 span=1096ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-L    summary: before=67.1 after=67.1 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-L    summary: before=67.1 after=67.1 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-L    summary: before=67.1 after=67.1 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-L    summary: before=67.1 after=67.1 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=0 blank_frames=0 frames=70 span=1094ms
+Tab-R    summary: before=83.3 after=83.3 blank_runs=1 blank_frames=1 frames=70 span=1101ms
+Tab-L    summary: before=67.1 after=67.1 blank_runs=1 blank_frames=1 frames=70 span=1101ms

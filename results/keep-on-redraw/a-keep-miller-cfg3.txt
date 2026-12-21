@@ -1,0 +1,27 @@
+== r2-keep-miller-cfg3
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             1     72712      0 51x15 at 108,1, intact  sent at +60 ms
+j b.png                 1    277773      1 51x17 at 108,1, intact  sent at +113 ms
+j big.png               1    267923      1 51x17 at 108,1, intact  sent at +262 ms
+cmdline : Esc           0         0      0 51x17 at 108,1, intact
+Ctrl-L                  1    267923      1 51x17 at 108,1, intact  sent at +4 ms
+t (select)              0         0      0 51x17 at 108,1, intact
+menu :version           0         0      1 51x17 at 108,1, 867 of 867 cells overwritten
+menu closed             1    267923      0 51x17 at 108,1, intact  sent at +9 ms
+sort dialog             0         0      1 51x17 at 108,1, 867 of 867 cells overwritten
+sort closed             1    267923      0 51x17 at 108,1, intact  sent at +10 ms
+resize 150              1    240707      0 48x16 at 101,1, intact  sent at +255 ms
+resize 160              1    267923      0 51x17 at 108,1, intact  sent at +3 ms
+shell :!true            1    267923      1 51x17 at 108,1, intact  sent at +14 ms
+long message            0         0      1 51x17 at 108,1, 714 of 867 cells overwritten
+message closed          1    267923      0 51x17 at 108,1, intact  sent at +6 ms
+suggest z               0         0      1 51x17 at 108,1, 867 of 867 cells overwritten
+suggest closed          1    267923      0 51x17 at 108,1, intact  sent at +8 ms
+tabnew                  1    267923      1 51x17 at 108,2, intact  sent at +252 ms
+tab back                2    535846      2 51x17 at 108,2, intact  sent at +4,9 ms
+tabclose                2    535846      2 51x17 at 108,1, intact  sent at +5,6 ms
+k b.png                 1    277773      1 51x17 at 108,1, intact  sent at +3 ms
+k a.jpg                 1     72712      1 51x15 at 108,1, intact  sent at +3 ms
+quit                    0         0      1 51x15 at 108,1, 765 of 765 cells overwritten
+total                  18   4424676     16

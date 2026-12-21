@@ -1,0 +1,10 @@
+Time from the Esc key to the last terminal output of that step, directory with
+50000 empty files on tmpfs, configs/default, quick view off (scenario dialogs-big),
+three runs per build.
+
+base 1 sort Esc 68 ms; sort Esc 2 67 ms; change Esc 62 ms
+base 2 sort Esc 56 ms; sort Esc 2 72 ms; change Esc 59 ms
+base 3 sort Esc 59 ms; sort Esc 2 59 ms; change Esc 59 ms
+dialogs 1 sort Esc 12 ms; sort Esc 2 12 ms; change Esc 11 ms
+dialogs 2 sort Esc 7 ms; sort Esc 2 8 ms; change Esc 7 ms
+dialogs 3 sort Esc 7 ms; sort Esc 2 7 ms; change Esc 11 ms

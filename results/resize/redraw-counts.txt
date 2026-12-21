@@ -1,0 +1,10 @@
+countsteps.py (gdb breakpoints), scenario 'resize', config configs/default,
+quick view on b.png.  Columns: update_start (full redraws), ui_pass_through,
+wipe_area.  The first resize to 150 columns runs the previewer for the new
+size, whose end causes one more redraw in both builds.
+
+step            base         fix
+resize 150      3  6  3      3  6  3
+resize 160      2  4  2      1  2  1
+resize 160x40   3  6  3      2  4  2
+resize back     2  4  2      1  2  1

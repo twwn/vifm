@@ -1,0 +1,27 @@
+step                begin    end   sixels  outside
+start                   0      0        0        0
+view-on                 2      2        2        1
+j b.png                 2      2        2        1
+j big.png               2      2        2        1
+cmdline : Esc           0      0        0        0
+Ctrl-L                  1      1        3        2
+t (select)              0      0        1        1
+menu :version           0      0        0        0
+menu closed             1      1        3        2
+sort dialog             0      0        0        0
+sort closed             1      1        3        2
+resize 150              3      3        2        1
+resize 160              2      2        4        2
+shell :!true            1      1        2        1
+long message            0      0        0        0
+message closed          1      1        3        2
+suggest z               0      0        0        0
+suggest closed          1      1        2        1
+tabnew                  2      2        2        1
+tab back                1      1        2        1
+tabclose                1      1        2        1
+k b.png                 1      1        1        0
+k a.jpg                 1      1        1        0
+quit                    0      0        0        0
+end                     0      0        0        0
+total                  23     23       37       20   open at end: 0

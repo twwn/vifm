@@ -1,0 +1,8 @@
+== prg-base-gif-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller (a.jpg)      2    145424      1 51x15 at 108,1, intact  sent at +50,51 ms
+j anim.gif             20     15702      9 51x17 at 108,44, 51 of 867 cells overwritten  sent at +1032,1032,1032,1032,1032,1032,1032,1032,1032,1032,1033,1033,1033,1033,1033,1033,1033,1033,1033,1033 ms
+k a.jpg                 1     72712      0 51x15 at 108,1, intact  sent at +0 ms
+quit                    1     72712      2 51x15 at 108,1, 765 of 765 cells overwritten  sent at +0 ms
+total                  24    306550     12

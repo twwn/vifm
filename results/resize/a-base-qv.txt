@@ -1,0 +1,27 @@
+== rz-base-qv
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      0 76x22 at 82,2, intact
+j b.png                 2   1204118      1 76x26 at 82,2, intact
+j big.png               2   1126740      1 76x26 at 82,2, intact
+cmdline : Esc           0         0      0 76x26 at 82,2, intact
+Ctrl-L                  3   1690110      1 76x26 at 82,2, intact
+t (select)              1    563370      0 76x26 at 82,2, intact
+menu :version           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+menu closed             3   1690110      0 76x26 at 82,2, intact
+sort dialog             0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort closed             3   1690110      1 76x26 at 82,2, intact
+resize 150              2    975024      0 71x24 at 77,2, intact
+resize 160              4   2253480      1 76x26 at 82,2, intact
+shell :!true            2   1126740      1 76x26 at 82,2, intact
+long message            0         0      1 76x26 at 82,2, 1824 of 1976 cells overwritten
+message closed          3   1690110      0 76x26 at 82,2, intact
+suggest z               0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+suggest closed          2   1126740      0 76x26 at 82,2, intact
+tabnew                  2   1126740      1 76x26 at 82,3, intact
+tab back                2   1126740      1 76x26 at 82,3, intact
+tabclose                2   1126740      1 76x26 at 82,2, intact
+k b.png                 1    602059      1 76x26 at 82,2, intact
+k a.jpg                 1    163302      1 76x22 at 82,2, intact
+quit                    0         0      1 76x22 at 82,2, 1672 of 1672 cells overwritten
+total                  37  19608837     16

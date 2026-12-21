@@ -1,0 +1,13 @@
+== pr-base-dialogs-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +50,51 ms
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +93,95 ms
+sort dialog             1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +1 ms
+sort Esc                4   1111092      3 51x17 at 108,1, intact  sent at +6,8,9,10 ms
+sort dialog 2           1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +1 ms
+sort Enter              6   1666638      5 51x17 at 108,1, intact  sent at +2,3,4,6,6,8 ms
+change dialog           1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +1 ms
+change Esc              4   1111092      3 51x17 at 108,1, intact  sent at +5,7,8,10 ms
+quit                    1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +1 ms
+total                  22   5700884     22

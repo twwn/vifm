@@ -1,0 +1,28 @@
+step                 kt-prA-miller-kit     kt-all-miller-kit
+                        images/deletes        images/deletes
+start                              0/0                   0/0
+only+miller                        1/0                   1/0
+j b.png                            1/0                   1/1
+j big.png                          1/0                   1/1
+cmdline : Esc                      0/0                   0/0
+Ctrl-L                             1/0                   1/1
+t (select)                         0/0                   0/0
+menu :version                      0/0                   0/1
+menu closed                        1/0                   1/0
+sort dialog                        0/0                   0/1
+sort closed                        1/0                   1/0
+resize 150                         1/0                   1/1
+resize 160                         1/0                   1/1
+shell :!true                       1/0                   1/1
+long message                       0/0                   0/0
+message closed                     1/0                   1/1
+suggest z                          0/0                   0/1
+suggest closed                     1/0                   1/0
+tabnew                             1/0                   1/1
+tab back                           2/0                   1/1
+tabclose                           2/0                   1/1
+k b.png                            1/0                   1/1
+k a.jpg                            1/0                   1/1
+quit                               0/0                   0/1
+end                                0/0                   0/0
+total                             18/0                 16/16

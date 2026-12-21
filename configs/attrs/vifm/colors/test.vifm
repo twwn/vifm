@@ -1,0 +1,4 @@
+highlight clear
+highlight Win cterm=reverse,underline ctermfg=white ctermbg=black
+highlight OtherWin cterm=bold ctermbg=236
+highlight AuxWin cterm=italic ctermbg=17

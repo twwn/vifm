@@ -1,0 +1,10 @@
+step                  update_start ui_pass_through       wipe_area
+start                            3               0               0
+view-on                          3               4               2
+j b.png                          2               3               2
+resize 150                       3               6               3
+resize 160                       2               4               2
+resize 160x40                    3               6               3
+resize back                      2               4               2
+quit                             0               0               1
+total                           18              27              15

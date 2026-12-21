@@ -1,0 +1,13 @@
+== c2-vmredraw-viewmode2-cfg step           update_start ui_pass_through  wipe_area
+step               sixels     bytes  wipes image at end start                     3               0          0
+start                   0         0      0 none j b.png                   1               0          0
+j b.png                 0         0      0 none e (view mode)             1               1          1
+e (view mode)           1    602059      0 76x26 at 2,2, intact  sent at +73 ms /zzz not found            1               1          1
+/zzz not found          1    602059      1 76x26 at 2,2, intact  sent at +6 ms resize 150                2               3          2
+resize 150              2   1063934      1 71x24 at 2,2, intact  sent at +69,72 ms resize 160                2               2          2
+resize 160              2   1204118      1 76x26 at 2,2, intact  sent at +8,9 ms resize 160x40             2               2          2
+resize 160x40           2   1204118      1 76x26 at 2,2, intact  sent at +64,67 ms resize back               2               2          2
+resize back             2   1204118      1 76x26 at 2,2, intact  sent at +1,4 ms q                         1               0          1
+q                       0         0      1 76x26 at 2,2, 1976 of 1976 cells overwritten quit                      0               0          0
+quit                    0         0      0 76x26 at 2,2, 1976 of 1976 cells overwritten 
+total                  10   5880406      6 

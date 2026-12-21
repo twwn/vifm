@@ -1,0 +1,13 @@
+== r-base-miller2-cfg3
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+miller both             4     74672      2 25x8 at 54,1, intact  sent at +53,55,57,59 ms
+j b.png                 4    195634      4 25x9 at 54,1, intact  sent at +80,81,82,83 ms
+Tab                     7    251638      7 25x8 at 134,1, intact  sent at +2,3,9,87,90,94,96 ms
+j other b.png           1     79149      1 25x9 at 134,1, intact  sent at +2 ms
+Tab back                6    474894      6 25x9 at 54,1, intact  sent at +2,5,8,10,11,12 ms
+Tab again               6    474894      6 25x9 at 134,1, intact  sent at +3,6,9,12,15,17 ms
+Ctrl-L                  5    395745      5 25x9 at 134,1, intact  sent at +3,4,5,6,7 ms
+k                       1     18668      1 25x8 at 134,1, intact  sent at +2 ms
+quit                    1     18668      3 25x8 at 134,1, 200 of 200 cells overwritten  sent at +3 ms
+total                  35   1983962     35

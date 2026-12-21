@@ -1,0 +1,13 @@
+== c3-base-dialogs-miller-cfg step                             update_start            ui_pass_through                  wipe_area populate_dir_list_internal
+step               sixels     bytes  wipes image at end start                                       3                          0                          0                          4
+start                   0         0      0 none only+miller                                 4                          5                          9                          0
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +74,78 ms j b.png                                     2                          3                          6                          0
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +101,103 ms sort dialog                                 0                          1                          3                          0
+sort dialog             1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +4 ms sort Esc                                    2                          4                          8                          1
+sort Esc                4   1111092      3 51x17 at 108,1, intact  sent at +9,14,19,26 ms sort dialog 2                               0                          1                          3                          0
+sort dialog 2           1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +4 ms sort Enter                                  2                          6                         12                          2
+sort Enter              6   1666638      5 51x17 at 108,1, intact  sent at +2,6,8,10,11,13 ms change dialog                               0                          1                          3                          0
+change dialog           1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +5 ms change Esc                                  2                          4                          8                          1
+change Esc              4   1111092      3 51x17 at 108,1, intact  sent at +9,11,12,13 ms quit                                        0                          1                          3                          0
+quit                    1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +5 ms total                                      15                         26                         55                          8
+total                  22   5700884     22 

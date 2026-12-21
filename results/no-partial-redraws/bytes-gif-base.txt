@@ -1,0 +1,5 @@
+start                  other   13891  sixel       0
+view-on (anim.gif)     other    9266  sixel  326604
+j a.jpg                other   33849  sixel   32922
+k anim.gif             other     826  sixel  163302
+quit                   other     820  sixel       0

@@ -1,0 +1,9 @@
+== pr-base-load-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +50,51 ms
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +77,78 ms
+j big.png               2    535846      2 51x17 at 108,1, intact  sent at +242,243 ms
+j c.png                 2    376378      2 51x39 at 108,1, intact  sent at +46,47 ms
+quit                    1    188189      2 51x39 at 108,1, 1989 of 1989 cells overwritten  sent at +0 ms
+total                   9   1801383      9

@@ -1,0 +1,18 @@
+== vm-base
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+j b.png                 0         0      0 none
+e (view mode)           1    602059      0 76x26 at 2,2, intact  sent at +63 ms
+j                       1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+k                       1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+Ctrl-D                  1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+G                       1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+gg                      1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+/x search               1    602059      1 76x26 at 2,2, intact  sent at +11 ms
+r (redraw)              1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+Ctrl-L                  1    602059      1 76x26 at 2,2, intact  sent at +0 ms
+resize 150              4   2127868      3 71x24 at 2,2, intact  sent at +68,71,73,77 ms
+resize 160              4   2408236      3 76x26 at 2,2, intact  sent at +8,11,12,14 ms
+q                       0         0      1 76x26 at 2,2, 1976 of 1976 cells overwritten
+quit                    0         0      0 76x26 at 2,2, 1976 of 1976 cells overwritten
+total                  17   9954635     15

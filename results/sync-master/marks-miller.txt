@@ -1,0 +1,27 @@
+step                begin    end   sixels  outside
+start                   0      0        0        0
+only+miller             5      5        2        0
+j b.png                 3      3        2        0
+j big.png               3      3        2        0
+cmdline : Esc           1      1        1        0
+Ctrl-L                  3      3        3        0
+t (select)              1      1        1        0
+menu :version           1      1        1        0
+menu closed             3      3        3        0
+sort dialog             1      1        1        0
+sort closed             4      4        4        0
+resize 150              6      6        2        0
+resize 160              4      4        4        0
+shell :!true            3      3        3        0
+long message            1      1        1        0
+message closed          3      3        3        0
+suggest z               0      0        0        0
+suggest closed          2      2        2        0
+tabnew                  8      8        3        0
+tab back                3      3        3        0
+tabclose                4      4        4        0
+k b.png                 1      1        1        0
+k a.jpg                 1      1        1        0
+quit                    1      1        1        0
+end                     0      0        0        0
+total                  62     62       48        0   open at end: 0

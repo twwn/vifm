@@ -1,0 +1,19 @@
+qv  base 37/16 -> 37/16 same  pt 16/14 -> 16/14 same  rr 34/14 -> 34/14 same
+miller  base 48/46 -> 48/46 same  pt 18/16 -> 18/16 same  rr 42/40 -> 42/40 same
+miller2  base 33/33 -> 33/33 same  pt 7/7 -> 7/7 same  rr 33/33 -> 33/33 same
+viewmode  base 17/15 -> 17/15 same  pt 11/9 -> 11/9 same  rr 11/9 -> 11/9 same
+viewmode2  base 18/14 -> 18/14 same  pt 17/13 -> 17/13 same  rr 6/2 -> 6/2 same
+viewmode-qv  base 17/13 -> 17/13 same  pt 13/11 -> 13/11 same  rr 11/7 -> 11/7 same
+resize  base 16/4 -> 16/4 same  pt 6/2 -> 6/2 same  rr 12/2 -> 12/2 same
+resize-modes  base 31/10 -> 31/10 same  pt 11/6 -> 11/6 same  rr 23/6 -> 23/6 same
+tabs-qv  base 22/11 -> 22/11 same  pt 11/11 -> 11/11 same  rr 22/11 -> 22/11 same
+tabs-miller  base 34/34 -> 34/34 same  pt 13/13 -> 13/13 same  rr 27/27 -> 27/27 same
+dialogs  base 22/12 -> 22/12 same  pt 7/7 -> 7/7 same  rr 17/8 -> 17/8 same
+dialogs-miller  base 22/22 -> 22/22 same  pt 5/5 -> 5/5 same  rr 16/16 -> 16/16 same
+gif  base 23/8 -> 23/8 same  pt 12/5 -> 12/5 same  rr 23/8 -> 23/8 same
+gif-miller  base 24/12 -> 24/12 same  pt 12/6 -> 12/6 same  rr 24/12 -> 24/12 same
+load  base 8/4 -> 8/4 same  pt 4/4 -> 4/4 same  rr 8/4 -> 8/4 same
+load-miller  base 9/9 -> 9/9 same  pt 4/4 -> 4/4 same  rr 9/9 -> 9/9 same
+sync qv 37/16 -> 37/16
+sync miller 48/46 -> 48/46
+sync viewmode 17/15 -> 17/15

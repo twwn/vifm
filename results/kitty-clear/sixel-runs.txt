@@ -1,0 +1,2 @@
+base sixel run: ESC _G sequences: 0
+kitty sixel run: ESC _G sequences: 0

@@ -1,0 +1,16 @@
+== c3-tabs-tabs-miller-cfg step                  update_start ui_pass_through       wipe_area
+step               sixels     bytes  wipes image at end start                            3               0               0
+start                   0         0      0 none only+miller                      4               5               9
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +52,53 ms j b.png                          2               3               6
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +79,81 ms tabnew                           3               5              11
+tabnew                  3    833319      3 51x17 at 108,2, intact  sent at +1,81,83 ms gt (back)                        2               2               5
+gt (back)               2    555546      2 51x17 at 108,2, intact  sent at +1,2 ms gt (new)                         2               2               5
+gt (new)                2    555546      2 51x17 at 108,2, intact  sent at +4,11 ms gt (back) 2                      2               2               5
+gt (back) 2             2    555546      2 51x17 at 108,2, intact  sent at +6,12 ms tabclose (other)                 2               3               7
+tabclose (other)        3    833319      3 51x17 at 108,1, intact  sent at +4,12,18 ms pane tabs                        2               3               7
+pane tabs               3    833319      3 51x17 at 108,1, intact  sent at +5,13,20 ms gt (pane)                        2               2               5
+gt (pane)               2    555546      2 51x17 at 108,1, intact  sent at +7,17 ms gt (pane) 2                      2               2               5
+gt (pane) 2             2    555546      2 51x17 at 108,1, intact  sent at +5,12 ms tabclose (pane)                  2               3               7
+tabclose (pane)         3    833319      3 51x17 at 108,1, intact  sent at +4,13,19 ms quit                             0               1               3
+quit                    1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +4 ms total                           28              33              75
+total                  27   7089749     27 

@@ -1,0 +1,8 @@
+a-<build>-<scenario>.txt: pty runs (drive.py, 160x45, config configs/default, files in a directory of their own), analyzed with analyze.py.
+  base = master 9cfa1e7, prA = branch pr-pass-through (4 commits), prB = branch pr-redraws (4 commits).
+  gif and gif-miller use configs/gif (chafa with animation for *.gif) and the directory with a.jpg and anim.gif (10 frames); each frame is one sixel image.
+  Screen text identical to base at the end of every step, except row 3 of the :version menu (build version).
+fs-<build>-<run>.txt: foot frame captures in a miller view (frames-miller.sh, 3 rounds, two runs each), base vs prA.
+  A capture counts as blank if blank_runs or blank_frames > 0; j/k move to another picture, so one blank run is expected there.
+apc-*.txt: kitty graphics commands per step with configs/kitty (chafa -f kitty), prA alone vs the whole stack
+  (prA + prB + test fix + kitty fix + sync): images sent / deletes.

@@ -1,0 +1,6 @@
+pt qv: menu :version          differs in rows [3]
+pt miller: menu :version          differs in rows [3]
+rr qv: menu :version          differs in rows [3]
+rr miller: menu :version          differs in rows [3]
+sync qv: menu :version          differs in rows [3]
+sync miller: menu :version          differs in rows [3]

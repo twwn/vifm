@@ -1,0 +1,6 @@
+set vifminfo=
+set dotdirs=
+set previewoptions=graphicsdelay:0
+fileviewer *.png,*.jpg chafa --format=sixels --size=%pwx%ph --animate=off --polite=on %c %pd
+only
+set millerview milleroptions=lsize:1,csize:1,rsize:1,rpreview:all

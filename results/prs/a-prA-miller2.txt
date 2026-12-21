@@ -1,0 +1,13 @@
+== pr-prA-miller2
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+miller both             2     37336      0 25x8 at 134,1, intact  sent at +50,50 ms
+j b.png                 1     79149      1 25x9 at 54,1, intact  sent at +92 ms
+Tab                     0         0      0 25x9 at 54,1, intact
+j other b.png           1     79149      1 25x9 at 134,1, intact  sent at +2 ms
+Tab back                0         0      0 25x9 at 134,1, intact
+Tab again               0         0      0 25x9 at 134,1, intact
+Ctrl-L                  2    158298      2 25x9 at 54,1, intact  sent at +2,132 ms
+k                       1     18668      1 25x8 at 134,1, intact  sent at +3 ms
+quit                    0         0      2 25x8 at 134,1, 200 of 200 cells overwritten
+total                   7    372600      7

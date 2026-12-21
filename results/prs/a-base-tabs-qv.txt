@@ -1,0 +1,16 @@
+== pr-base-tabs-qv
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      0 76x22 at 82,2, intact  sent at +47,49 ms
+j b.png                 2   1204118      1 76x26 at 82,2, intact  sent at +78,80 ms
+tabnew                  2   1204118      1 76x26 at 82,3, intact  sent at +78,79 ms
+gt (back)               2   1204118      1 76x26 at 82,3, intact  sent at +0,2 ms
+gt (new)                2   1204118      1 76x26 at 82,3, intact  sent at +0,2 ms
+gt (back) 2             2   1204118      1 76x26 at 82,3, intact  sent at +0,1 ms
+tabclose (other)        2   1204118      1 76x26 at 82,2, intact  sent at +5,7 ms
+pane tabs               2   1204118      1 76x26 at 82,2, intact  sent at +1,3 ms
+gt (pane)               2   1204118      1 76x26 at 82,2, intact  sent at +0,3 ms
+gt (pane) 2             2   1204118      1 76x26 at 82,2, intact  sent at +0,2 ms
+tabclose (pane)         2   1204118      1 76x26 at 82,2, intact  sent at +1,2 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                  22  12367784     11

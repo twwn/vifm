@@ -1,0 +1,6 @@
+base-miller2-attrs     sixels 35, wipes 35
+base-miller-attrs      sixels 48, wipes 46
+base-qv-attrs          sixels 37, wipes 16
+pt-miller2-attrs       sixels 13, wipes 13
+pt-miller-attrs        sixels 18, wipes 16
+pt-qv-attrs            sixels 16, wipes 14

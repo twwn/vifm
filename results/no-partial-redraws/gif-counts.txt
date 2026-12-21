@@ -1,0 +1,20 @@
+Counts from countsteps.py (gdb breakpoints), scenarios 'gif' and 'gif-miller',
+config configs/gif, files: a.jpg and anim.gif (600x400, 10 frames of 100 ms).
+The cursor starts on a.jpg (it sorts before anim.gif). These runs were made
+before the labels in drive.py were corrected; the rows below use the right ones.
+
+gif (quick view)             update_start ui_pass_through wipe_area
+  base   view-on                        4               6         3
+  base   j (onto anim.gif)             12              23        12
+  base   k (back to a.jpg)              1               1         1
+  vcache view-on                        3               4         2
+  vcache j (onto anim.gif)              2               3         2
+  vcache k (back to a.jpg)              1               1         1
+
+gif-miller
+  base   only+miller (a.jpg)            4               5         9
+  base   j anim.gif                    12              23        46
+  base   k a.jpg                        1               1         2
+  vcache only+miller (a.jpg)            4               5         9
+  vcache j anim.gif                     2               3         6
+  vcache k a.jpg                        1               1         2

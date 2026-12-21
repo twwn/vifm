@@ -1,0 +1,7 @@
+step           update_start ui_pass_through  wipe_area
+start                     3               0          0
+view-on                   8              14          7
+j b.png                  24              47         24
+j big.png                24              47         24
+j c.png                   9              17          9
+quit                      0               0          1

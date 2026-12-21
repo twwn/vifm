@@ -1,0 +1,1 @@
+miller runs use a copy of the files in a directory of its own (q/files; now $FILES, with logs in $OUT), so that the parent column doesn't change while gdb writes its log

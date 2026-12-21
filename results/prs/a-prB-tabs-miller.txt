@@ -1,0 +1,16 @@
+== pr-prB-tabs-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +49,50 ms
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +77,78 ms
+tabnew                  3    833319      3 51x17 at 108,2, intact  sent at +0,79,81 ms
+gt (back)               2    555546      2 51x17 at 108,2, intact  sent at +1,2 ms
+gt (new)                2    555546      2 51x17 at 108,2, intact  sent at +0,2 ms
+gt (back) 2             2    555546      2 51x17 at 108,2, intact  sent at +0,2 ms
+tabclose (other)        3    833319      3 51x17 at 108,1, intact  sent at +0,5,6 ms
+pane tabs               3    833319      3 51x17 at 108,1, intact  sent at +0,2,3 ms
+gt (pane)               2    555546      2 51x17 at 108,1, intact  sent at +0,1 ms
+gt (pane) 2             2    555546      2 51x17 at 108,1, intact  sent at +3,9 ms
+tabclose (pane)         3    833319      3 51x17 at 108,1, intact  sent at +2,8,13 ms
+quit                    1    277773      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +0 ms
+total                  27   7089749     27

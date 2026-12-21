@@ -1,0 +1,10 @@
+#!/bin/sh
+# streamsix W H FILE: sixels from chafa, written 16 KB at a time every 20 ms, like
+# an encoder that sends bands as it goes
+chafa --format=sixels --size="$1x$2" --animate=off --polite=on "$3" | python3 -I -c '
+import sys, time
+d = sys.stdin.buffer.read()
+for i in range(0, len(d), 16384):
+    sys.stdout.buffer.write(d[i:i + 16384])
+    sys.stdout.buffer.flush()
+    time.sleep(0.02)'

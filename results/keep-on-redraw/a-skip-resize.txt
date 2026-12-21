@@ -1,0 +1,11 @@
+== r3-skip-resize
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 1    163302      0 76x22 at 82,2, intact  sent at +47 ms
+j b.png                 1    602059      1 76x26 at 82,2, intact  sent at +93 ms
+resize 150              1    531967      0 71x24 at 77,2, intact  sent at +81 ms
+resize 160              2   1204118      1 76x26 at 82,2, intact  sent at +0,3 ms
+resize 160x40           1    602059      0 76x26 at 82,2, intact  sent at +80 ms
+resize back             2   1204118      1 76x26 at 82,2, intact  sent at +0,2 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                   8   4307623      4

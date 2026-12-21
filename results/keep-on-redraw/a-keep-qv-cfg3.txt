@@ -1,0 +1,27 @@
+== r2-keep-qv-cfg3
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 1    163302      0 76x22 at 82,2, intact  sent at +47 ms
+j b.png                 1    602059      1 76x26 at 82,2, intact  sent at +77 ms
+j big.png               1    563370      1 76x26 at 82,2, intact  sent at +243 ms
+cmdline : Esc           0         0      0 76x26 at 82,2, intact
+Ctrl-L                  1    563370      1 76x26 at 82,2, intact  sent at +0 ms
+t (select)              0         0      0 76x26 at 82,2, intact
+menu :version           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+menu closed             1    563370      0 76x26 at 82,2, intact  sent at +5 ms
+sort dialog             0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort closed             1    563370      0 76x26 at 82,2, intact  sent at +5 ms
+resize 150              1    487512      0 71x24 at 77,2, intact  sent at +236 ms
+resize 160              1    563370      0 76x26 at 82,2, intact  sent at +2 ms
+shell :!true            1    563370      1 76x26 at 82,2, intact  sent at +12 ms
+long message            0         0      1 76x26 at 82,2, 1824 of 1976 cells overwritten
+message closed          1    563370      0 76x26 at 82,2, intact  sent at +2 ms
+suggest z               0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+suggest closed          1    563370      0 76x26 at 82,2, intact  sent at +6 ms
+tabnew                  1    563370      1 76x26 at 82,3, intact  sent at +264 ms
+tab back                1    563370      1 76x26 at 82,3, intact  sent at +2 ms
+tabclose                1    563370      1 76x26 at 82,2, intact  sent at +3 ms
+k b.png                 1    602059      1 76x26 at 82,2, intact  sent at +1 ms
+k a.jpg                 1    163302      1 76x22 at 82,2, intact  sent at +2 ms
+quit                    0         0      1 76x22 at 82,2, 1672 of 1672 cells overwritten
+total                  16   8215304     14

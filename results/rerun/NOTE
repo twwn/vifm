@@ -1,0 +1,26 @@
+Rerun of the main checks with the scripts as published here, on 2026-12-21,
+builds of the pushed branches (builds.txt) and the images from mkfiles.sh.
+
+pty-totals.txt: sixels/wipes of every scenario with configs/default, recorded
+  (results/prs, results/sync-master) -> rerun. All 48 match; byte counts differ
+  a little because of the other images.
+attrs-totals.txt: configs/attrs; base matches results/skip-unchanged/a-base-*-cfg3,
+  pt matches results/keep-on-redraw/a-keep-*-cfg3 (Tab in miller2 still resends).
+apc-qv.txt: kitty images/deletes, base 39/0, pt 16/0, kitty 39/18, as recorded.
+marks-*.txt: sync markers always paired, same sixels inside and outside as
+  recorded (miller has 64 markers here vs 62 recorded: one more empty pair).
+screens-diff.txt: steps whose screen text differs from master's: only row 3
+  of the :version menu (build version).
+count-resize-*.txt: count.sh, resize: full redraws (update_start) on resizes to
+  a size seen before 2 -> 1, as in results/resize/redraw-counts.txt. The first
+  resize to 150 columns shows 2 here vs 3 there (the single patch), counted
+  with the previewer's run for the new size.
+dialogs-big-timing.txt: leaving the sort/change dialog in 50 000 files, files
+  on disk (not tmpfs): 59-68 ms -> 12-14 ms.
+frames-*.txt: one run of 3 rounds each (the PR used two runs). Blank captures,
+  base -> sync: miller j 7/9 -> 4/9, k 6/9 -> 0/9, t 5/6 -> 3/6, :Esc 0/3 -> 0/3,
+  Ctrl-L 3/3 -> 2/3; quick view j 9/9 -> 5/9, k 5/9 -> 1/9, t 0/6 -> 0/6,
+  :Esc 0/3 -> 0/3, Ctrl-L 2/3 -> 0/3.
+k-*-grid.png, k3-*-grid.png: kitty-shots.sh sets 1 and 3, base leaves images
+  over text previews, the file list, a long message and the dialogs, kitty
+  leaves none.

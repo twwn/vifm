@@ -1,0 +1,14 @@
+== c2-base-viewmode-qv-cfg step           update_start ui_pass_through  wipe_area
+step               sixels     bytes  wipes image at end start                     3               0          0
+start                   0         0      0 none view-on                   3               4          2
+view-on                 2    326604      0 76x22 at 82,2, intact  sent at +50,50 ms j b.png                   2               3          2
+j b.png                 2   1204118      1 76x26 at 82,2, intact  sent at +79,80 ms S-Tab (view mode)            1               1          1
+S-Tab (view mode)       1    602059      1 76x26 at 82,2, intact  sent at +7 ms j                         1               1          1
+j                       1    602059      1 76x26 at 82,2, intact  sent at +1 ms /zzz not found            1               1          1
+/zzz not found          1    602059      1 76x26 at 82,2, intact  sent at +8 ms Ctrl-L                    1               1          1
+Ctrl-L                  1    602059      1 76x26 at 82,2, intact  sent at +1 ms resize 150                2               5          4
+resize 150              4   2127868      3 71x24 at 77,2, intact  sent at +82,84,86,88 ms resize 160                2               4          4
+resize 160              4   2408236      3 76x26 at 82,2, intact  sent at +14,18,24,32 ms q                         1               1          1
+q                       1    602059      1 76x26 at 82,2, intact  sent at +0 ms quit                      0               0          1
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten 
+total                  17   9077121     13 

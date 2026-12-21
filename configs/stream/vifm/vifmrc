@@ -1,0 +1,6 @@
+set vifminfo=
+set dotdirs=
+set previewoptions=graphicsdelay:0
+set nofastrun
+fileviewer *.png,*.jpg "$MEASURE_DIR"/streamsix %pw %ph %c %pd
+set suggestoptions=normal,keys,delay:0

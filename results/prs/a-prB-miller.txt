@@ -1,0 +1,27 @@
+== pr-prB-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +51,53 ms
+j b.png                 2    555546      2 51x17 at 108,1, intact  sent at +77,78 ms
+j big.png               2    535846      2 51x17 at 108,1, intact  sent at +227,228 ms
+cmdline : Esc           1    267923      1 51x17 at 108,1, intact  sent at +6 ms
+Ctrl-L                  3    803769      3 51x17 at 108,1, intact  sent at +0,1,2 ms
+t (select)              1    267923      1 51x17 at 108,1, intact  sent at +0 ms
+menu :version           1    267923      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +2 ms
+menu closed             3    803769      2 51x17 at 108,1, intact  sent at +7,11,16 ms
+sort dialog             1    267923      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +0 ms
+sort closed             2    535846      1 51x17 at 108,1, intact  sent at +5,7 ms
+resize 150              2    481414      1 48x16 at 101,1, intact  sent at +261,262 ms
+resize 160              2    535846      1 51x17 at 108,1, intact  sent at +0,2 ms
+shell :!true            3    803769      3 51x17 at 108,1, intact  sent at +1,5,7 ms
+long message            1    267923      2 51x17 at 108,1, 714 of 867 cells overwritten  sent at +3 ms
+message closed          3    803769      2 51x17 at 108,1, intact  sent at +0,1,2 ms
+suggest z               0         0      1 51x17 at 108,1, 867 of 867 cells overwritten
+suggest closed          2    535846      1 51x17 at 108,1, intact  sent at +5,7 ms
+tabnew                  3    803769      3 51x17 at 108,2, intact  sent at +0,244,245 ms
+tab back                2    535846      2 51x17 at 108,2, intact  sent at +0,2 ms
+tabclose                3    803769      3 51x17 at 108,1, intact  sent at +0,6,7 ms
+k b.png                 1    277773      1 51x17 at 108,1, intact  sent at +0 ms
+k a.jpg                 1     72712      1 51x15 at 108,1, intact  sent at +0 ms
+quit                    1     72712      2 51x15 at 108,1, 765 of 765 cells overwritten  sent at +0 ms
+total                  42  10447040     40

@@ -1,0 +1,19 @@
+== pr-prA-dialogs
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 1    163302      0 76x22 at 82,2, intact  sent at +128 ms
+j b.png                 1    602059      1 76x26 at 82,2, intact  sent at +108 ms
+sort dialog             0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort Esc                1    602059      0 76x26 at 82,2, intact  sent at +7 ms
+sort dialog 2           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort Enter              1    602059      0 76x26 at 82,2, intact  sent at +2 ms
+change dialog           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+change Esc              1    602059      0 76x26 at 82,2, intact  sent at +7 ms
+t select                0         0      0 76x26 at 82,2, intact
+sort dialog sel         0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort Esc sel            1    602059      0 76x26 at 82,2, intact  sent at +5 ms
+t select 2              0         0      0 76x26 at 82,2, intact
+change dialog sel       0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+change Esc sel          1    602059      0 76x26 at 82,2, intact  sent at +5 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                   7   3775656      7

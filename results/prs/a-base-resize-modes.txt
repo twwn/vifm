@@ -1,0 +1,28 @@
+== pr-base-resize-modes
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      0 76x22 at 82,2, intact  sent at +47,48 ms
+j b.png                 2   1204118      1 76x26 at 82,2, intact  sent at +77,80 ms
+menu :history           0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+menu shrink 120x30      0         0      0 none
+menu shrink 100x20      0         0      0 none
+menu grow 160x45        0         0      0 none
+menu closed             3   1806177      0 76x26 at 82,2, intact  sent at +5,7,9 ms
+sort dialog             0         0      0 76x26 at 82,2, intact
+sort shrink 120x30      2    660974      0 56x19 at 62,2, intact  sent at +77,78 ms
+sort grow               4   2408236      1 76x26 at 82,2, intact  sent at +0,2,4,6 ms
+sort closed             0         0      0 76x26 at 82,2, intact
+cmdline :abc            0         0      0 76x26 at 82,2, intact
+cmd shrink 100x25       2    464846      0 46x16 at 52,2, intact  sent at +77,78 ms
+cmd grow                4   2408236      2 76x26 at 82,2, intact  sent at +0,2,5,6 ms
+cmdline Esc             0         0      0 76x26 at 82,2, intact
+e view mode             0         0      0 76x26 at 82,2, intact
+view shrink 120x30      4   1321948      1 56x19 at 62,2, intact  sent at +0,1,2,3 ms
+view grow               4   2408236      1 76x26 at 82,2, intact  sent at +1,2,3,6 ms
+view q                  0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+msg :echo               2   1204118      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +0,2 ms
+msg shrink 120x30       0         0      0 none
+msg grow                0         0      0 none
+msg Enter               2   1204118      0 76x26 at 82,2, intact  sent at +2,4 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                  31  15417611     10

@@ -1,0 +1,11 @@
+== pr-prB-resize
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      0 76x22 at 82,2, intact  sent at +47,51 ms
+j b.png                 2   1204118      1 76x26 at 82,2, intact  sent at +77,78 ms
+resize 150              2   1063934      0 71x24 at 77,2, intact  sent at +108,110 ms
+resize 160              2   1204118      0 76x26 at 82,2, intact  sent at +0,1 ms
+resize 160x40           2   1204118      0 76x26 at 82,2, intact  sent at +108,109 ms
+resize back             2   1204118      0 76x26 at 82,2, intact  sent at +0,1 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                  12   6207010      2

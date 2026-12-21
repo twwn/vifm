@@ -1,0 +1,6 @@
+set vifminfo=
+set dotdirs=
+set previewoptions=graphicsdelay:0
+set nofastrun
+fileviewer *.png,*.jpg "$MEASURE_DIR"/gview.sh 100 %c %px %py %pw %ph %pc echo "$(python3 -I -c 'import time; print(time.monotonic())') clear" >> "$MEASURE_WORK"/gview.log
+set suggestoptions=normal,keys,delay:0

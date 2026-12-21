@@ -1,0 +1,13 @@
+== r-fix-miller2-cfg
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+miller both             2     37336      0 25x8 at 134,1, intact  sent at +50,51 ms
+j b.png                 2     97817      2 25x8 at 134,1, intact  sent at +78,79 ms
+Tab                     3    116485      3 25x9 at 54,1, intact  sent at +1,79,80 ms
+j other b.png           1     79149      1 25x9 at 134,1, intact  sent at +0 ms
+Tab back                2    158298      2 25x9 at 134,1, intact  sent at +0,1 ms
+Tab again               2    158298      2 25x9 at 54,1, intact  sent at +2,2 ms
+Ctrl-L                  2    158298      2 25x9 at 54,1, intact  sent at +2,5 ms
+k                       1     18668      1 25x8 at 134,1, intact  sent at +0 ms
+quit                    0         0      2 25x8 at 134,1, 200 of 200 cells overwritten
+total                  15    824349     15

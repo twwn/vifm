@@ -1,0 +1,5 @@
+base: 9cfa1e7bb work/builds/base/src/vifm
+sync: 230c47290 work/builds/sync/src/vifm
+pt: 636a872b7 work/builds/pt/src/vifm
+rr: 8da456925 work/builds/rr/src/vifm
+kitty: 1553c51c7 work/builds/kitty/src/vifm

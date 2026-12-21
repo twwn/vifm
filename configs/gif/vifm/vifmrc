@@ -1,0 +1,7 @@
+set vifminfo=
+set dotdirs=
+set previewoptions=graphicsdelay:0
+set nofastrun
+fileviewer *.jpg chafa --format=sixels --size=%pwx%ph --animate=off --polite=on %c %pd
+fileviewer *.gif chafa --format=sixels --size=%pwx%ph --polite=on %c %pd
+set suggestoptions=normal,keys,delay:0

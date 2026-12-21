@@ -1,0 +1,8 @@
+== prg-prA-gif
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on (a.jpg)         1    163302      0 76x22 at 82,2, intact  sent at +62 ms
+j anim.gif             10     16461      4 76x26 at 82,44, 76 of 1976 cells overwritten  sent at +1035,1035,1035,1035,1035,1035,1035,1035,1035,1035 ms
+k a.jpg                 1    163302      0 76x22 at 82,2, intact  sent at +0 ms
+quit                    0         0      1 76x22 at 82,2, 1672 of 1672 cells overwritten
+total                  12    343065      5

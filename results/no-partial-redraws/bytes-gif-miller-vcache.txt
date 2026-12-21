@@ -1,0 +1,5 @@
+start                  other   13912  sixel       0
+only+miller (a.jpg)    other   13293  sixel  145424
+j anim.gif             other    5798  sixel   15702
+k a.jpg                other    1662  sixel   72712
+quit                   other    2646  sixel   72712

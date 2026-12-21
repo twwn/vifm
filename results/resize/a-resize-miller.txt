@@ -1,0 +1,27 @@
+== rz-resize-miller
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact
+j b.png                 2    555546      2 51x17 at 108,1, intact
+j big.png               2    535846      2 51x17 at 108,1, intact
+cmdline : Esc           1    267923      1 51x17 at 108,1, intact
+Ctrl-L                  3    803769      3 51x17 at 108,1, intact
+t (select)              1    267923      1 51x17 at 108,1, intact
+menu :version           1    267923      2 51x17 at 108,1, 867 of 867 cells overwritten
+menu closed             3    803769      2 51x17 at 108,1, intact
+sort dialog             1    267923      2 51x17 at 108,1, 867 of 867 cells overwritten
+sort closed             4   1071692      3 51x17 at 108,1, intact
+resize 150              2    481414      1 48x16 at 101,1, intact
+resize 160              2    535846      1 51x17 at 108,1, intact
+shell :!true            3    803769      3 51x17 at 108,1, intact
+long message            1    267923      2 51x17 at 108,1, 714 of 867 cells overwritten
+message closed          3    803769      2 51x17 at 108,1, intact
+suggest z               0         0      1 51x17 at 108,1, 867 of 867 cells overwritten
+suggest closed          2    535846      1 51x17 at 108,1, intact
+tabnew                  3    803769      3 51x17 at 108,2, intact
+tab back                3    803769      3 51x17 at 108,2, intact
+tabclose                4   1071692      4 51x17 at 108,1, intact
+k b.png                 1    277773      1 51x17 at 108,1, intact
+k a.jpg                 1     72712      1 51x15 at 108,1, intact
+quit                    1     72712      2 51x15 at 108,1, 765 of 765 cells overwritten
+total                  46  11518732     44

@@ -1,0 +1,6 @@
+Synchronized output on master 9cfa1e7, branch sync-graphics-preview (helpers placed before ui_pass_through_clear()).
+sm-<build>-<run>.txt: foot frame captures in a miller view (frames-miller.sh); sq-*: the same in quick view (frames-qv.sh). 3 rounds, two runs per build.
+  base = master, sync = the branch, stack = all five branches together. A capture counts as blank if blank_runs or blank_frames > 0.
+marks-<scenario>.txt: CSI ?2026 h/l markers and sixels per step of the pty runs (marks.py; "outside" = sixels sent outside a begin/end pair,
+  which in quick view are the cache path drawing over the intact picture without a clear). a-sync-*.txt: analyze.py of the same runs;
+  sixel totals equal master's (results/prs/a-base-*.txt) and screens are identical.

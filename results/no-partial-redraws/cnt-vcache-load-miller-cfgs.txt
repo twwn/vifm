@@ -1,0 +1,7 @@
+step           update_start ui_pass_through  wipe_area
+start                     3               0          0
+only+miller               4               5          9
+j b.png                   2               3          6
+j big.png                 2               3          6
+j c.png                   2               3          6
+quit                      0               1          3

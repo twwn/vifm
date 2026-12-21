@@ -39,7 +39,7 @@
 #include <stdlib.h> /* abs() free() */
 #include <stdio.h> /* snprintf() vsnprintf() */
 #include <string.h> /* memset() strcat() strcmp() strcpy() strdup() strlen() */
-#include <wchar.h> /* wint_t wcslen() */
+#include <wchar.h> /* wcscmp() wint_t wcslen() */
 
 #include "../cfg/config.h"
 #include "../cfg/info.h"
@@ -207,6 +207,7 @@ static char * format_view_title(const view_t *view, path_func pf,
 static void print_view_title(const view_t *view, int active_view, char title[]);
 static col_attr_t fixup_titles_attributes(const view_t *view, int active_view);
 static int is_forced_list_mode(const view_t *view);
+static int cchars_equal(const cchar_t *a, const cchar_t *b);
 
 /* List of macros that are expanded in the ruler. */
 static const char RULER_MACROS[] = "-xlLPS%[]";
@@ -3186,6 +3187,64 @@ ui_pass_through(const strlist_t *lines, WINDOW *win, int x, int y)
 	touchwin(status_bar);
 	checked_wmove(status_bar, 0, 0);
 	use_wrefresh(status_bar);
+}
+
+int
+ui_win_area_is_on_screen(WINDOW *win, int x, int y, int w, int h)
+{
+	/* The first check is for tests.  After endwin() curses redraws everything on
+	 * the next refresh. */
+	if(win == NULL || isendwin())
+	{
+		return 0;
+	}
+
+	/* curscr is what curses thinks is on the screen.  Reading it moves its
+	 * cursor, which is restored below along with the cursor of the window. */
+	int win_y, win_x, scr_y, scr_x;
+	getyx(win, win_y, win_x);
+	getyx(curscr, scr_y, scr_x);
+
+	const int beg_y = getbegy(win);
+	const int beg_x = getbegx(win);
+
+	int same = 1;
+	int row, col;
+	for(row = y; row < y + h && same; ++row)
+	{
+		for(col = x; col < x + w && same; ++col)
+		{
+			cchar_t win_cch, scr_cch;
+			same = mvwin_wch(win, row, col, &win_cch) != ERR
+			    && mvwin_wch(curscr, beg_y + row, beg_x + col, &scr_cch) != ERR
+			    && cchars_equal(&win_cch, &scr_cch);
+		}
+	}
+
+	wmove(curscr, scr_y, scr_x);
+	wmove(win, win_y, win_x);
+	return same;
+}
+
+/* Compares two complex characters.  Returns non-zero if they are equal,
+ * otherwise zero is returned. */
+static int
+cchars_equal(const cchar_t *a, const cchar_t *b)
+{
+	attr_t a_attrs, b_attrs;
+	short a_pair, b_pair;
+	wchar_t a_wch[getcchar(a, NULL, &a_attrs, &a_pair, NULL)];
+	wchar_t b_wch[getcchar(b, NULL, &b_attrs, &b_pair, NULL)];
+	if(sizeof(a_wch) != sizeof(b_wch))
+	{
+		return 0;
+	}
+
+	getcchar(a, a_wch, &a_attrs, &a_pair, NULL);
+	getcchar(b, b_wch, &b_attrs, &b_pair, NULL);
+	return a_attrs == b_attrs
+	    && a_pair == b_pair
+	    && wcscmp(a_wch, b_wch) == 0;
 }
 
 int

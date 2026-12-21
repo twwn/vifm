@@ -39,6 +39,7 @@
 #include "../modes/view.h"
 #include "../utils/filemon.h"
 #include "../utils/fs.h"
+#include "../utils/macros.h"
 #include "../utils/path.h"
 #include "../utils/str.h"
 #include "../utils/string_array.h"
@@ -68,7 +69,7 @@ typedef struct
 	char *viewer;      /* Viewer of the file. */
 	filemon_t filemon; /* Timestamp for the file. */
 	preview_area_t pa; /* Where preview is being drawn. */
-	strlist_t lines;   /* Lines of graphics (not pass through. */
+	strlist_t lines;   /* Lines of graphics (not pass through). */
 	int beg_x;         /* Original x coordinate of host window. */
 	int beg_y;         /* Original y coordinate of host window. */
 	ViewerKind kind;   /* Kind of preview. */
@@ -119,11 +120,16 @@ static void draw_lines(const strlist_t *lines, int wrapped,
 		const preview_area_t *parea, ViewerKind kind);
 static void write_message(const char msg[], const preview_area_t *parea);
 static void cleanup_for_text(const preview_area_t *parea);
+static int keep_pass_through(const preview_area_t *parea);
 static void wipe_area(const preview_area_t *parea);
+static void fill_background(const preview_area_t *parea);
+static void invalidate_graphics(const preview_area_t *parea);
 static void fill_area(const preview_area_t *parea);
 
 /* Cached preview data for a single file entry. */
 static quickview_cache_t qv_cache;
+/* Cached preview data of miller columns of left and right views. */
+static quickview_cache_t lwin_cache, rwin_cache;
 
 int
 qv_ensure_is_shown(void)
@@ -229,8 +235,6 @@ qv_draw(view_t *view)
 const char *
 qv_draw_on(const dir_entry_t *entry, const preview_area_t *parea)
 {
-	static quickview_cache_t lwin_cache, rwin_cache;
-
 	ui_set_attr(parea->view->win, &parea->def_col, -1);
 	fill_area(parea);
 
@@ -240,11 +244,31 @@ qv_draw_on(const dir_entry_t *entry, const preview_area_t *parea)
 
 	parea->view->displays_graphics = (cache->kind != VK_TEXTUAL);
 
-	/* Unconditionally invalidate graphics cache, since we don't keep track of its
-	 * validity in any way. */
-	cache->graphics_lost = 1;
+	/* Only validity of pass-through output on the screen is tracked (see
+	 * qv_is_drawn_on()), so unconditionally invalidate other graphics. */
+	if(cache->kind != VK_PASS_THROUGH)
+	{
+		cache->graphics_lost = 1;
+	}
 
 	return clear_cmd;
+}
+
+int
+qv_is_drawn_on(const dir_entry_t *entry, const preview_area_t *parea)
+{
+	const quickview_cache_t *cache =
+		(parea->view == &lwin ? &lwin_cache : &rwin_cache);
+
+	/* view_file() won't draw graphics while dialog is shown. */
+	if(cache->kind != VK_PASS_THROUGH || modes_is_dialog_like())
+	{
+		return 0;
+	}
+
+	char path[PATH_MAX + 1];
+	qv_get_path_to_explore(entry, path, sizeof(path));
+	return is_cache_valid(cache, path, qv_get_viewer(path), parea);
 }
 
 /* Draws preview of the entry in the other view.  Returns preview clear command
@@ -330,8 +354,18 @@ view_file(const char path[], const preview_area_t *parea,
 		/* Update area as we might draw preview at a different location. */
 		cache->pa = *parea;
 
-		draw_lines(&cache->lines, cfg.wrap_quick_view, &cache->pa, cache->kind);
-		return clear_cmd;
+		if(cache->kind != VK_PASS_THROUGH)
+		{
+			draw_lines(&cache->lines, cfg.wrap_quick_view, &cache->pa, cache->kind);
+			return clear_cmd;
+		}
+
+		if(keep_pass_through(parea))
+		{
+			return clear_cmd;
+		}
+
+		/* Otherwise clear the area and draw the preview again. */
 	}
 
 	int max_lines = is_dir(path) ? ui_qv_height(parea->view)
@@ -359,9 +393,18 @@ view_file(const char path[], const preview_area_t *parea,
 	strlist_t lines = get_lines(cache);
 	draw_lines(&lines, cfg.wrap_quick_view, &cache->pa, cache->kind);
 
-	if(cache->kind != VK_TEXTUAL)
+	if(cache->kind == VK_PASS_THROUGH && lines.nitems == 0)
 	{
-		free_string_array(cache->lines.items, cache->lines.nitems);
+		/* Output isn't ready yet (incomplete output isn't returned), so there is
+		 * nothing on the screen to keep. */
+		cache->graphics_lost = 1;
+	}
+
+	free_string_array(cache->lines.items, cache->lines.nitems);
+	cache->lines.items = NULL;
+	cache->lines.nitems = 0;
+	if(cache->kind == VK_GRAPHICAL)
+	{
 		cache->lines.items = copy_string_array(lines.items, lines.nitems);
 		cache->lines.nitems = lines.nitems;
 	}
@@ -940,11 +983,28 @@ qv_cleanup_area(const preview_area_t *parea, const char cmd[])
 	wipe_area(parea);
 }
 
+/* Prepares area for redrawing the screen without disturbing pass-through output
+ * that's still there from the last time.  Returns non-zero on success and zero
+ * if the output needs to be drawn again. */
+static int
+keep_pass_through(const preview_area_t *parea)
+{
+	/* Put the same characters under the output as wipe_area() did before it was
+	 * drawn and check that curses won't redraw any of them, because that would
+	 * erase the output. */
+	fill_background(parea);
+	ui_set_attr(parea->view->win, &parea->def_col, -1);
+	return ui_win_area_is_on_screen(parea->view->win, parea->x, parea->y,
+			parea->w, parea->h);
+}
+
 /* Ensures that area of a view is updated on the screen (e.g. to clear anything
  * put there by other programs as well). */
 static void
 wipe_area(const preview_area_t *parea)
 {
+	invalidate_graphics(parea);
+
 	if(curr_stats.preview.kind == VK_PASS_THROUGH)
 	{
 		ui_pass_through_clear(parea);
@@ -956,14 +1016,7 @@ wipe_area(const preview_area_t *parea)
 		return;
 	}
 
-	/* User doesn't need to see fake filling so draw it with the color of
-	 * background. */
-	col_attr_t col = parea->def_col;
-	col.attr = 0;
-	col.gui_attr = 0;
-	ui_set_attr(parea->view->win, &col, -1);
-
-	fill_area(parea);
+	fill_background(parea);
 	/* The check is for tests, which work otherwise. */
 	if(parea->view->win != NULL)
 	{
@@ -972,6 +1025,45 @@ wipe_area(const preview_area_t *parea)
 	ui_refresh_win(parea->view->win);
 
 	ui_set_attr(parea->view->win, &parea->def_col, -1);
+}
+
+/* Fills preview area with spaces of background color. */
+static void
+fill_background(const preview_area_t *parea)
+{
+	/* User doesn't need to see fake filling so draw it with the color of
+	 * background. */
+	col_attr_t col = parea->def_col;
+	col.attr = 0;
+	col.gui_attr = 0;
+	ui_set_attr(parea->view->win, &col, -1);
+
+	fill_area(parea);
+}
+
+/* Marks graphics of cached previews which intersect with the area as no longer
+ * present on the screen. */
+static void
+invalidate_graphics(const preview_area_t *parea)
+{
+	const int x = getbegx(parea->view->win) + parea->x;
+	const int y = getbegy(parea->view->win) + parea->y;
+
+	quickview_cache_t *caches[] = { &qv_cache, &lwin_cache, &rwin_cache };
+
+	size_t i;
+	for(i = 0U; i < ARRAY_LEN(caches); ++i)
+	{
+		quickview_cache_t *cache = caches[i];
+		const int cache_x = cache->beg_x + cache->pa.x;
+		const int cache_y = cache->beg_y + cache->pa.y;
+
+		if(x < cache_x + cache->pa.w && cache_x < x + parea->w &&
+				y < cache_y + cache->pa.h && cache_y < y + parea->h)
+		{
+			cache->graphics_lost = 1;
+		}
+	}
 }
 
 /* Fills preview area with spaces just to clear background. */
@@ -1033,8 +1125,10 @@ qv_get_path_to_explore(const dir_entry_t *entry, char buf[], size_t buf_len)
 void
 qv_ui_updated(void)
 {
-	/* Invalidate graphical cache. */
+	/* Invalidate graphical caches. */
 	qv_cache.graphics_lost = 1;
+	lwin_cache.graphics_lost = 1;
+	rwin_cache.graphics_lost = 1;
 }
 
 /* vim: set tabstop=2 softtabstop=2 shiftwidth=2 noexpandtab cinoptions-=(0 : */

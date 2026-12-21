@@ -203,6 +203,9 @@
 	Don't clear and send again pass-through preview on scrolling in view
 	mode.
 
+	Don't clear and send again pass-through previews which are still on the
+	screen.
+
 	Fixed 'trashdir' with "%r" on BSD-like systems (those with getmntinfo()
 	instead of getmntent() API).  The regression was apparently introduced in
 	v0.9.1-beta.  Thanks to sublimal.

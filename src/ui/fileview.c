@@ -168,6 +168,7 @@ static void format_inode(void *data, size_t buf_len, char buf[],
 #endif
 static void format_id(void *data, size_t buf_len, char buf[],
 		const format_info_t *info);
+static int is_miller_graphics_kept(view_t *view);
 static void hide_miller_graphics(view_t *view);
 static size_t calculate_column_width(view_t *view);
 static size_t calculate_columns_count(view_t *view);
@@ -332,7 +333,10 @@ draw_dir_list_only(view_t *view)
 
 	view->top_line = calculate_top_position(view, view->top_line);
 
-	hide_miller_graphics(view);
+	if(!is_miller_graphics_kept(view))
+	{
+		hide_miller_graphics(view);
+	}
 	ui_view_erase(view, 0);
 
 	draw_left_column(view);
@@ -1861,6 +1865,28 @@ fview_set_millerview(view_t *view, int enabled)
 		view->miller_view = enabled;
 		ui_view_schedule_redraw(view);
 	}
+}
+
+/* Checks whether graphics of miller preview is on the screen and is going to
+ * stay there unchanged after the view is redrawn (see draw_right_column()).
+ * Returns non-zero if so, otherwise zero is returned. */
+static int
+is_miller_graphics_kept(view_t *view)
+{
+	if(!ui_view_is_in_miller_view(view) || !view->displays_graphics ||
+			view->miller_preview == MP_DIRS || ui_view_right_reserved(view) - 1 <= 0)
+	{
+		return 0;
+	}
+
+	const dir_entry_t *entry = get_current_entry(view);
+	if(fentry_is_dir(entry))
+	{
+		return 0;
+	}
+
+	const preview_area_t parea = get_miller_preview_area(view);
+	return qv_is_drawn_on(entry, &parea);
 }
 
 /* Clears miller graphics if it's currently visible. */

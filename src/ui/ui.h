@@ -857,6 +857,11 @@ struct preview_area_t;
  * it. */
 void ui_pass_through_clear(const struct preview_area_t *parea);
 
+/* Checks whether curses believes that the screen already shows what an area of
+ * the window contains, meaning that refreshing the window won't output anything
+ * for the area.  Returns non-zero if so, otherwise zero is returned. */
+int ui_win_area_is_on_screen(WINDOW *win, int x, int y, int w, int h);
+
 /* Maps column name to column id.  Returns column id or -1 on error. */
 int ui_map_column_name(const char name[]);
 

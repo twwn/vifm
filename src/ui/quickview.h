@@ -59,6 +59,12 @@ void qv_draw(struct view_t *view);
 const char * qv_draw_on(const struct dir_entry_t *entry,
 		const preview_area_t *parea);
 
+/* Checks whether pass-through output drawn by qv_draw_on() for the entry on the
+ * area is still on the screen and would be kept by the next call to
+ * qv_draw_on().  Returns non-zero if so, otherwise zero is returned. */
+int qv_is_drawn_on(const struct dir_entry_t *entry,
+		const preview_area_t *parea);
+
 /* Toggles state of the quick view. */
 void qv_toggle(void);
 

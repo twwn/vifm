@@ -34,6 +34,7 @@
 #include "int/fuse.h"
 #include "int/term_title.h"
 #include "ui/cancellation.h"
+#include "ui/quickview.h"
 #include "ui/ui.h"
 #include "utils/log.h"
 #include "utils/macros.h"
@@ -70,6 +71,8 @@ static void
 received_sigcont(void)
 {
 	reset_prog_mode();
+	/* Something else could have drawn on the screen while we were stopped. */
+	qv_graphics_lost();
 	stats_redraw_later();
 }
 

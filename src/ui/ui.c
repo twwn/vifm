@@ -727,6 +727,11 @@ update_geometry(void)
 	update_term_size();
 
 	getmaxyx(stdscr, screen_y, screen_x);
+	if(screen_y != cfg.lines || screen_x != cfg.columns)
+	{
+		/* Terminals can drop graphics when they are resized. */
+		qv_graphics_lost();
+	}
 	cfg.lines = screen_y;
 	cfg.columns = screen_x;
 
@@ -839,7 +844,15 @@ update_start(UpdateType update_kind)
 		return 0;
 	}
 
-	qv_ui_updated();
+	if(update_kind == UT_FULL)
+	{
+		/* Full update is also how the user asks to fix the screen. */
+		qv_graphics_lost();
+	}
+	else
+	{
+		qv_ui_updated();
+	}
 
 	update_views(update_kind == UT_FULL);
 	/* Redraw message dialog over updated panes.  It's not very nice to do it
@@ -2988,6 +3001,7 @@ ui_shutdown(void)
 		ui_hide_graphics();
 		def_prog_mode();
 		endwin();
+		qv_graphics_lost();
 	}
 }
 

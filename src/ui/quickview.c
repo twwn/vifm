@@ -1125,7 +1125,23 @@ qv_get_path_to_explore(const dir_entry_t *entry, char buf[], size_t buf_len)
 void
 qv_ui_updated(void)
 {
-	/* Invalidate graphical caches. */
+	/* Pass-through output is left alone, because whether it's still on the
+	 * screen is checked before drawing it (see keep_pass_through()). */
+	quickview_cache_t *caches[] = { &qv_cache, &lwin_cache, &rwin_cache };
+
+	size_t i;
+	for(i = 0U; i < ARRAY_LEN(caches); ++i)
+	{
+		if(caches[i]->kind != VK_PASS_THROUGH)
+		{
+			caches[i]->graphics_lost = 1;
+		}
+	}
+}
+
+void
+qv_graphics_lost(void)
+{
 	qv_cache.graphics_lost = 1;
 	lwin_cache.graphics_lost = 1;
 	rwin_cache.graphics_lost = 1;

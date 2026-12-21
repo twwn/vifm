@@ -97,8 +97,15 @@ FILE * qv_view_dir(const char path[], int max_lines);
 void qv_get_path_to_explore(const struct dir_entry_t *entry, char buf[],
 		size_t buf_len);
 
-/* Informs this unit that its data was probably erased from the screen. */
+/* Informs this unit that its data was probably erased from the screen.  This
+ * doesn't apply to pass-through output, which is redrawn only if curses has
+ * drawn over it. */
 void qv_ui_updated(void);
+
+/* Informs this unit that its data might be gone from the screen in a way curses
+ * doesn't know about (e.g., after the terminal was resized or used by another
+ * application, or on request of the user to redraw the screen). */
+void qv_graphics_lost(void);
 
 #endif /* VIFM__UI__QUICKVIEW_H__ */
 

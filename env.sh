@@ -18,6 +18,10 @@ abs() { case $1 in /*) echo "$1" ;; *) echo "$PWD/$1" ;; esac; }
 MEASURE_WORK=$(abs "$MEASURE_WORK") BUILDS=$(abs "$BUILDS") FILES=$(abs "$FILES")
 GIFS=$(abs "$GIFS") BIG=$(abs "$BIG") OUT=$(abs "$OUT")
 export MEASURE_DIR MEASURE_WORK BUILDS FILES GIFS BIG OUT
+# vifm skips a viewer whose command it can't find, and it doesn't expand
+# variables for that check: configs name gview.sh and streamsix without a path
+PATH=$MEASURE_DIR:$PATH
+export PATH
 mkdir -p "$OUT"
 
 # vifm_bin VARIANT: path of the vifm binary of a build.

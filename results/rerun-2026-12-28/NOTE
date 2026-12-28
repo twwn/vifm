@@ -1,0 +1,15 @@
+Rerun on 2026-12-28 on master e558ef244 with the changed branches.
+
+Builds: sync 7dfcdc456, syncold d184d5973 (before the change), pt2 a7827b18c,
+rr2 1ffd6db00, kitty2 4f5ba7f32. pt, rr and kitty are the same branches
+before the fixes of the review; their totals are the same.
+
+pty-totals.txt: name, "total", sixels, bytes, wipes. As recorded before, except
+  one sixel fewer in single runs of load-miller, dialogs-miller and miller with
+  attrs (depends on timing). The runs with the graphical config in this file
+  and all runs with the kitty config have no sixels.
+marks-graphical.txt: a %px %py previewer: 18 and 12 pairs of markers before the
+  change, none now.
+frames-*.txt: one run of 3 rounds each. The first runs (miller, qv) overlapped
+  with compiling, so their counts are less reliable than those in sync-master.
+dialogs-big-timing.txt: files on disk.

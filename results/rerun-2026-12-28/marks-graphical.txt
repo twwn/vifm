@@ -1,0 +1,94 @@
+== sync-qv
+step                begin    end   sixels  outside
+start                   0      0        0        0
+view-on                 0      0        0        0
+j b.png                 0      0        0        0
+j big.png               0      0        0        0
+cmdline : Esc           0      0        0        0
+Ctrl-L                  0      0        0        0
+t (select)              0      0        0        0
+menu :version           0      0        0        0
+menu closed             0      0        0        0
+sort dialog             0      0        0        0
+sort closed             0      0        0        0
+resize 150              0      0        0        0
+resize 160              0      0        0        0
+shell :!true            0      0        0        0
+long message            0      0        0        0
+message closed          0      0        0        0
+suggest z               0      0        0        0
+suggest closed          0      0        0        0
+tabnew                  0      0        0        0
+tab back                0      0        0        0
+tabclose                0      0        0        0
+k b.png                 0      0        0        0
+k a.jpg                 0      0        0        0
+quit                    0      0        0        0
+end                     0      0        0        0
+total                   0      0        0        0   open at end: 0
+== sync-viewmode
+step                begin    end   sixels  outside
+start                   0      0        0        0
+j b.png                 0      0        0        0
+e (view mode)           0      0        0        0
+j                       0      0        0        0
+k                       0      0        0        0
+Ctrl-D                  0      0        0        0
+G                       0      0        0        0
+gg                      0      0        0        0
+/x search               0      0        0        0
+r (redraw)              0      0        0        0
+Ctrl-L                  0      0        0        0
+resize 150              0      0        0        0
+resize 160              0      0        0        0
+q                       0      0        0        0
+quit                    0      0        0        0
+end                     0      0        0        0
+total                   0      0        0        0   open at end: 0
+== syncold-qv
+step                begin    end   sixels  outside
+start                   0      0        0        0
+view-on                 1      1        0        0
+j b.png                 1      1        0        0
+j big.png               1      1        0        0
+cmdline : Esc           0      0        0        0
+Ctrl-L                  1      1        0        0
+t (select)              0      0        0        0
+menu :version           0      0        0        0
+menu closed             1      1        0        0
+sort dialog             0      0        0        0
+sort closed             1      1        0        0
+resize 150              2      2        0        0
+resize 160              2      2        0        0
+shell :!true            1      1        0        0
+long message            0      0        0        0
+message closed          1      1        0        0
+suggest z               0      0        0        0
+suggest closed          1      1        0        0
+tabnew                  1      1        0        0
+tab back                1      1        0        0
+tabclose                1      1        0        0
+k b.png                 1      1        0        0
+k a.jpg                 1      1        0        0
+quit                    0      0        0        0
+end                     0      0        0        0
+total                  18     18        0        0   open at end: 0
+== syncold-viewmode
+step                begin    end   sixels  outside
+start                   0      0        0        0
+j b.png                 0      0        0        0
+e (view mode)           1      1        0        0
+j                       0      0        0        0
+k                       0      0        0        0
+Ctrl-D                  0      0        0        0
+G                       0      0        0        0
+gg                      0      0        0        0
+/x search               1      1        0        0
+r (redraw)              1      1        0        0
+Ctrl-L                  1      1        0        0
+resize 150              4      4        0        0
+resize 160              4      4        0        0
+q                       0      0        0        0
+quit                    0      0        0        0
+end                     0      0        0        0
+total                  12     12        0        0   open at end: 0

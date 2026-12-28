@@ -1,0 +1,2 @@
+base-dialogs-big-default: start 197 ms; sort dialog 16 ms; sort Esc 59 ms; sort dialog 2 17 ms; sort Esc 2 54 ms; change dialog 3 ms; change Esc 70 ms; quit 1 ms
+rr2-dialogs-big-default: start 193 ms; sort dialog 17 ms; sort Esc 12 ms; sort dialog 2 17 ms; sort Esc 2 12 ms; change dialog 5 ms; change Esc 12 ms; quit 2 ms

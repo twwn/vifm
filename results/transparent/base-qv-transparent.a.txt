@@ -1,0 +1,27 @@
+== base-qv-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      1 76x22 at 82,2, intact  sent at +67,68 ms
+j b.png                 2   1084758      2 76x26 at 82,2, intact  sent at +183,184 ms
+j big.png               2   1135038      2 76x26 at 82,2, intact  sent at +281,289 ms
+cmdline : Esc           0         0      0 76x26 at 82,2, intact
+Ctrl-L                  3   1702557      2 76x26 at 82,2, intact  sent at +1,6,11 ms
+t (select)              1    567519      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +1 ms
+menu :version           0         0      0 76x26 at 82,2, 1976 of 1976 cells overwritten
+menu closed             3   1702557      1 76x26 at 82,2, intact  sent at +5,6,8 ms
+sort dialog             0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+sort closed             3   1702557      2 76x26 at 82,2, intact  sent at +5,7,8 ms
+resize 150              2    997810      1 71x24 at 77,2, intact  sent at +320,322 ms
+resize 160              4   2270076      3 76x26 at 82,2, intact  sent at +1,6,13,20 ms
+shell :!true            2   1135038      2 76x26 at 82,2, intact  sent at +10,18 ms
+long message            0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+message closed          3   1702557      1 76x26 at 82,2, intact  sent at +2,6,12 ms
+suggest z               0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+suggest closed          2   1135038      1 76x26 at 82,2, intact  sent at +5,6 ms
+tabnew                  2   1135038      2 76x26 at 82,3, intact  sent at +272,273 ms
+tab back                2   1135038      2 76x26 at 82,3, intact  sent at +2,7 ms
+tabclose                2   1135038      2 76x26 at 82,2, intact  sent at +4,12 ms
+k b.png                 1    542379      1 76x26 at 82,2, intact  sent at +1 ms
+k a.jpg                 1    163302      1 76x22 at 82,2, intact  sent at +1 ms
+quit                    0         0      1 76x22 at 82,2, 1672 of 1672 cells overwritten
+total                  37  19572904     31

@@ -1,0 +1,14 @@
+== base-viewmode-qv-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      1 76x22 at 82,2, intact  sent at +49,50 ms
+j b.png                 2   1084758      2 76x26 at 82,2, intact  sent at +174,177 ms
+S-Tab (view mode)       1    542379      2 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +12 ms
+j                       1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +0 ms
+/zzz not found          1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +10 ms
+Ctrl-L                  1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +0 ms
+resize 150              4   1900064      3 71x24 at 77,2, intact  sent at +70,72,73,75 ms
+resize 160              4   2169516      3 76x26 at 82,2, intact  sent at +30,40,48,59 ms
+q                       1    542379      1 76x26 at 82,2, intact  sent at +0 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                  17   8192837     16

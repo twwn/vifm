@@ -1,0 +1,13 @@
+== base-miller2-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+miller both             4     74672      3 25x8 at 54,1, intact  sent at +58,60,61,63 ms
+j b.png                 4    181216      4 25x9 at 54,1, intact  sent at +145,147,148,149 ms
+Tab                     7    237220      7 25x8 at 134,1, intact  sent at +1,3,11,151,152,154,154 ms
+j other b.png           1     71940      1 25x9 at 134,1, intact  sent at +2 ms
+Tab back                5    359700      5 25x9 at 54,1, intact  sent at +1,4,6,8,10 ms
+Tab again               5    359700      5 25x9 at 134,1, intact  sent at +2,4,6,8,10 ms
+Ctrl-L                  5    359700      5 25x9 at 134,1, intact  sent at +2,4,6,8,10 ms
+k                       1     18668      1 25x8 at 134,1, intact  sent at +0 ms
+quit                    1     18668      2 25x8 at 134,1, 200 of 200 cells overwritten  sent at +2 ms
+total                  33   1681484     33

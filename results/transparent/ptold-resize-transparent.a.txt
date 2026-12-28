@@ -1,0 +1,11 @@
+== ptold-resize-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 1    163302      1 76x22 at 82,2, 1672 of 1672 cells overwritten  sent at +78 ms
+j b.png                 1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +179 ms
+resize 150              1    475016      1 71x24 at 77,2, 1704 of 1704 cells overwritten  sent at +165 ms
+resize 160              1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +2 ms
+resize 160x40           1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +97 ms
+resize back             1    542379      1 76x26 at 82,2, 1976 of 1976 cells overwritten  sent at +1 ms
+quit                    0         0      0 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                   6   2807834      6

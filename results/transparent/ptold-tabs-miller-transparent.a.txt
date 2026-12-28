@@ -1,0 +1,16 @@
+== ptold-tabs-miller-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             1     72712      1 51x15 at 108,1, 765 of 765 cells overwritten  sent at +89 ms
+j b.png                 1    249002      1 51x17 at 108,1, 867 of 867 cells overwritten  sent at +146 ms
+tabnew                  1    249002      1 51x17 at 108,2, 867 of 867 cells overwritten  sent at +175 ms
+gt (back)               2    498004      2 51x17 at 108,2, 867 of 867 cells overwritten  sent at +3,8 ms
+gt (new)                1    249002      1 51x17 at 108,2, 867 of 867 cells overwritten  sent at +3 ms
+gt (back) 2             1    249002      1 51x17 at 108,2, 867 of 867 cells overwritten  sent at +4 ms
+tabclose (other)        2    498004      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +15,19 ms
+pane tabs               1    249002      1 51x17 at 108,1, 867 of 867 cells overwritten  sent at +1 ms
+gt (pane)               1    249002      1 51x17 at 108,1, 867 of 867 cells overwritten  sent at +0 ms
+gt (pane) 2             1    249002      1 51x17 at 108,1, 867 of 867 cells overwritten  sent at +4 ms
+tabclose (pane)         1    249002      1 51x17 at 108,1, 867 of 867 cells overwritten  sent at +5 ms
+quit                    0         0      0 51x17 at 108,1, 867 of 867 cells overwritten
+total                  13   3060736     13

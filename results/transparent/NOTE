@@ -1,0 +1,3 @@
+configs/transparent: Win and Border with default colors and no attributes.
+base e558ef244, ptold a7827b18c (before the fix), pt ca0845431. ncurses erased
+the kept picture along with the rest of a line in ptold.

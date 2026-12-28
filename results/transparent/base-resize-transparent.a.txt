@@ -1,0 +1,11 @@
+== base-resize-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+view-on                 2    326604      1 76x22 at 82,2, intact  sent at +63,64 ms
+j b.png                 2   1084758      2 76x26 at 82,2, intact  sent at +170,172 ms
+resize 150              2    950032      1 71x24 at 77,2, intact  sent at +150,151 ms
+resize 160              4   2169516      3 76x26 at 82,2, intact  sent at +2,10,17,24 ms
+resize 160x40           2   1084758      1 76x26 at 82,2, intact  sent at +99,100 ms
+resize back             4   2169516      3 76x26 at 82,2, intact  sent at +1,6,12,18 ms
+quit                    0         0      1 76x26 at 82,2, 1976 of 1976 cells overwritten
+total                  16   7785184     12

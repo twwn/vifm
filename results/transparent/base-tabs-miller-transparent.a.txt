@@ -1,0 +1,16 @@
+== base-tabs-miller-transparent
+step               sixels     bytes  wipes image at end
+start                   0         0      0 none
+only+miller             2    145424      1 51x15 at 108,1, intact  sent at +70,71 ms
+j b.png                 2    498004      2 51x17 at 108,1, intact  sent at +154,156 ms
+tabnew                  3    747006      3 51x17 at 108,2, intact  sent at +3,146,147 ms
+gt (back)               3    747006      3 51x17 at 108,2, intact  sent at +3,10,15 ms
+gt (new)                3    747006      3 51x17 at 108,2, intact  sent at +4,11,16 ms
+gt (back) 2             3    747006      3 51x17 at 108,2, intact  sent at +3,8,13 ms
+tabclose (other)        4    996008      4 51x17 at 108,1, intact  sent at +3,10,15,22 ms
+pane tabs               3    747006      3 51x17 at 108,1, intact  sent at +0,1,2 ms
+gt (pane)               3    747006      3 51x17 at 108,1, intact  sent at +1,2,3 ms
+gt (pane) 2             3    747006      3 51x17 at 108,1, intact  sent at +3,6,9 ms
+tabclose (pane)         4    996008      4 51x17 at 108,1, intact  sent at +2,7,11,15 ms
+quit                    1    249002      2 51x17 at 108,1, 867 of 867 cells overwritten  sent at +3 ms
+total                  34   8113488     34
